@@ -1,0 +1,6 @@
+# Raw recordings and generated results stay out of the repository.
+data/
+outputs/
+__pycache__/
+*.pyc
+.DS_Store
